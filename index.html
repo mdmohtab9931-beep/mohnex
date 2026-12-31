@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOHNEX | Indian Products Worldwide</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#08111e;color:#f5f5f5;line-height:1.6}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:#0d1a2b;position:sticky;top:0;z-index:5}
+.logo{font-size:27px;font-weight:900;color:#d9b66d;letter-spacing:3px}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{padding:90px 8%;background:linear-gradient(110deg,#08111e,#17314b);text-align:center}
+.hero h1{font-size:clamp(38px,7vw,65px);color:#e7c77e;line-height:1.15}
+.hero p{max-width:650px;margin:20px auto;color:#c8d1dc}
+.btn{display:inline-block;background:#d9b66d;color:#101827;padding:13px 23px;border-radius:5px;text-decoration:none;font-weight:bold;margin:8px;border:0;cursor:pointer}
+section{padding:65px 7%}
+.heading{text-align:center;margin-bottom:30px}
+.heading h2{font-size:32px;color:#e7c77e}
+.heading p{color:#aab7c5}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#122238;border:1px solid #293b50;border-radius:12px;padding:24px;transition:.2s}
+.card:hover{transform:translateY(-5px);border-color:#d9b66d}
+.card .emoji{font-size:38px}
+.card h3{color:#e7c77e;margin:12px 0}
+.card p{color:#bdc8d4;font-size:14px}
+.card button{margin-top:15px}
+.about{background:#101e30}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
+.step{padding:20px;background:#17283e;border-radius:9px}
+.step b{color:#e7c77e}
+form{max-width:650px;margin:auto;background:#122238;padding:25px;border-radius:12px}
+input,select,textarea{width:100%;padding:13px;margin:9px 0;background:#091525;border:1px solid #34465b;border-radius:5px;color:white}
+textarea{min-height:100px}
+footer{text-align:center;padding:30px;background:#050c15;color:#aab7c5}
+footer b{color:#e7c77e}
+@media(max-width:650px){header{flex-direction:column;gap:12px}nav a{margin:0 7px;font-size:12px}section{padding:45px 5%}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">MOHNEX</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<h1>INDIA TO THE<br>WHOLE WORLD.</h1>
+<p>Discover Indian products, quality craftsmanship and global trade opportunities with MOHNEX. Your connection to products from India.</p>
+<a class="btn" href="#products">Explore Products</a>
+<a class="btn" href="#contact">Request a Quote</a>
+</section>
+
+<section id="products">
+<div class="heading">
+<h2>Our Products</h2>
+<p>Explore our Indian product categories.</p>
+</div>
+<div class="grid">
+<div class="card"><div class="emoji">🌶️</div><h3>Indian Spices</h3><p>Turmeric, cardamom, cumin, black pepper and chilli.</p><button class="btn" onclick="choose('Indian Spices')">Enquire</button></div>
+<div class="card"><div class="emoji">🍚</div><h3>Basmati Rice</h3><p>Indian basmati rice and other rice varieties.</p><button class="btn" onclick="choose('Basmati Rice')">Enquire</button></div>
+<div class="card"><div class="emoji">🍵</div><h3>Indian Tea</h3><p>Darjeeling tea, Assam tea and green tea.</p><button class="btn" onclick="choose('Indian Tea')">Enquire</button></div>
+<div class="card"><div class="emoji">🧵</div><h3>Indian Textiles</h3><p>Cotton fabrics, scarves, sarees and clothing.</p><button class="btn" onclick="choose('Indian Textiles')">Enquire</button></div>
+<div class="card"><div class="emoji">🏺</div><h3>Handicrafts</h3><p>Handmade gifts, brass decor and wooden crafts.</p><button class="btn" onclick="choose('Handicrafts')">Enquire</button></div>
+<div class="card"><div class="emoji">🌿</div><h3>Herbal Products</h3><p>Neem, aloe vera and herbal personal care products.</p><button class="btn" onclick="choose('Herbal Products')">Enquire</button></div>
+<div class="card"><div class="emoji">👜</div><h3>Leather Products</h3><p>Wallets, bags, belts and leather accessories.</p><button class="btn" onclick="choose('Leather Products')">Enquire</button></div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="heading"><h2>About MOHNEX</h2>
+<p>Connecting Indian products with international markets.</p></div>
+<p style="max-width:750px;margin:auto;text-align:center;color:#c4cfdb">MOHNEX is an emerging international trade brand focused on showcasing Indian products to buyers worldwide. We aim to build reliable business relationships through clear communication, product information and professional service.</p>
+</section>
+
+<section>
+<div class="heading"><h2>How It Works</h2><p>A simple path to international enquiries.</p></div>
+<div class="steps">
+<div class="step"><b>01. Explore</b><p>Browse our product categories.</p></div>
+<div class="step"><b>02. Enquire</b><p>Send your product and quantity requirements.</p></div>
+<div class="step"><b>03. Discuss</b><p>Confirm pricing, samples and shipping terms.</p></div>
+<div class="step"><b>04. Delivery</b><p>Arrange export and delivery after all terms are agreed.</p></div>
+</div>
+</section>
+
+<section class="about" id="contact">
+<div class="heading"><h2>Contact MOHNEX</h2><p>Tell us what products you are looking for.</p></div>
+<form onsubmit="sendMessage(event)">
+<input id="name" placeholder="Your Full Name" required>
+<input id="email" type="email" placeholder="Your Email Address" required>
+<input id="country" placeholder="Your Country" required>
+<select id="product"><option value="">Select Product</option><option>Indian Spices</option><option>Basmati Rice</option><option>Indian Tea</option><option>Indian Textiles</option><option>Handicrafts</option><option>Herbal Products</option><option>Leather Products</option></select>
+<input id="quantity" placeholder="Required Quantity">
+<textarea id="message" placeholder="Your message"></textarea>
+<button class="btn" type="submit">Send Enquiry on WhatsApp</button>
+</form>
+<p style="text-align:center;color:#aab7c5;margin-top:15px">Email: Add your official business email</p>
+</section>
+</main>
+<footer>
+<div class="logo">MOHNEX</div>
+<p>Indian Products. Global Possibilities.</p>
+<p>© 2026 MOHNEX. All rights reserved.</p>
+</footer>
+<script>
+const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+function choose(product){
+document.getElementById('product').value=product;
+document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+}
+function sendMessage(e){
+e.preventDefault();
+const fields=['name','email','country','product','quantity','message'];
+const v=Object.fromEntries(fields.map(id=>[id,document.getElementById(id).value]));
+const msg=`MOHNEX Website Enquiry\nName: ${v.name}\nEmail: ${v.email}\nCountry: ${v.country}\nProduct: ${v.product}\nQuantity: ${v.quantity}\nMessage: ${v.message}`;
+if(WHATSAPP_NUMBER.includes('X')){
+alert('Please add your WhatsApp number in the website code first.');
+return;
+}
+window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(msg),'_blank');
+}
+</script>
+</body>
+</html>
